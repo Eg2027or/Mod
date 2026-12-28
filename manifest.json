@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Seasons Mod",
+    "description": "Смена времён года: погода, снег, эффекты",
+    "uuid": "ЗАМЕНИ-UUID-1",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    { "type": "data", "uuid": "ЗАМЕНИ-UUID-2", "version": [1, 0, 0] },
+    { "type": "script", "language": "javascript", "uuid": "ЗАМЕНИ-UUID-3", "entry": "scripts/main.js", "version": [1, 0, 0] }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.7.0" }
+  ]
+}
